@@ -77,8 +77,8 @@ impl Amm for Gamma {
         })
     }
 
-    fn label(&self) -> String {
-        "GAMMA".into()
+    fn label(&self) -> &'static str {
+        "GAMMA"
     }
 
     fn program_id(&self) -> Pubkey {
