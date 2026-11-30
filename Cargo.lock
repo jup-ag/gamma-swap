@@ -3508,9 +3508,9 @@ dependencies = [
 
 [[package]]
 name = "jupiter-amm-interface"
-version = "1.0.0-beta.0"
+version = "1.0.0-beta.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2670ad61b366894b2c991943f41fd2fda743e0e2b687cdacf35a275f50b6a497"
+checksum = "cb899269556d58f416027dd38eefd422d4615721a313c3a6112f47b24e667430"
 dependencies = [
  "ahash 0.8.12",
  "anyhow",
@@ -3518,11 +3518,11 @@ dependencies = [
  "rust_decimal",
  "serde",
  "serde_json",
- "solana-account 3.4.0",
- "solana-account-decoder 3.1.12",
+ "solana-account 4.3.1",
+ "solana-account-decoder-client-types 4.1.2",
  "solana-clock",
  "solana-instruction",
- "solana-pubkey 3.0.0",
+ "solana-pubkey 4.2.0",
 ]
 
 [[package]]
@@ -9264,7 +9264,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.1",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix 1.1.4",
  "windows-sys 0.61.2",
