@@ -3510,7 +3510,7 @@ dependencies = [
 name = "jupiter-amm-interface"
 version = "1.0.0-beta.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb899269556d58f416027dd38eefd422d4615721a313c3a6112f47b24e667430"
+checksum = "e4ce50cb89112013ed70af2e19efdea936014c9af5921363095b3e693a033f26"
 dependencies = [
  "ahash 0.8.12",
  "anyhow",
